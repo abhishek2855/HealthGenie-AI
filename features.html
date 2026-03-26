@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Features | Serenity Mind</title>
+    <script src="tailwind-config.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-background font-body text-on-surface sanctuary-bg flex flex-col min-h-screen">
+
+    <!-- Copy Navbar exactly like index.html here, BUT change Features link class to active -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-surface-container/50">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"><span
+                        class="material-symbols-outlined text-white text-xl">self_improvement</span></div>
+                <div class="text-xl font-bold text-primary tracking-tighter font-headline">Serenity Mind</div>
+            </a>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all duration-300"
+                    href="index.html">Home</a>
+                <a class="font-headline text-sm font-bold tracking-tight text-primary border-b-2 border-primary"
+                    href="features.html">Features</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all duration-300"
+                    href="resources.html">Resources</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all duration-300"
+                    href="mood.html">Mood Tracker</a>
+                <a href="chat.html"
+                    class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-headline text-sm font-semibold hover:bg-primary-dim transition-all">Start
+                    Chatting</a>
+            </div>
+            <button id="mobile-menu-btn"
+                class="md:hidden text-primary hover:bg-primary-container p-2 rounded-xl transition-colors"><span
+                    class="material-symbols-outlined">menu</span></button>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu"
+            class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-surface-container/50 px-8 py-6 shadow-xl flex flex-col gap-6">
+            <a class="font-headline text-lg font-semibold text-on-surface-variant" href="index.html">Home</a>
+            <a class="font-headline text-lg font-bold text-primary" href="features.html">Features</a>
+            <a class="font-headline text-lg font-semibold text-on-surface-variant" href="resources.html">Resources</a>
+            <a class="font-headline text-lg font-semibold text-on-surface-variant" href="mood.html">Mood Tracker</a>
+            <a href="chat.html"
+                class="bg-primary text-on-primary px-6 py-3 rounded-full font-headline text-center font-semibold hover:bg-primary-dim transition-all">Start
+                Chatting</a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-32 flex-grow">
+        <section class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface">Designed for Your Peace of
+                    Mind</h2>
+                <p class="text-on-surface-variant max-w-2xl mx-auto text-lg">Science-backed tools integrated into a
+                    seamless, calming experience.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Cards -->
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-surface-container/50 group cursor-default">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-primary-container/40 flex items-center justify-center text-primary mb-8 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl"
+                            style="font-variation-settings: 'FILL' 1;">favorite</span></div>
+                    <h3 class="font-headline font-extrabold text-xl mb-3">AI Emotional Support</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">Empathetic conversations
+                        powered by advanced AI trained on wellness protocols.</p>
+                </div>
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-surface-container/50 group cursor-default">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-secondary-container/40 flex items-center justify-center text-secondary mb-8 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl"
+                            style="font-variation-settings: 'FILL' 1;">neurology</span></div>
+                    <h3 class="font-headline font-extrabold text-xl mb-3">Personalized Plans</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">Daily activities tailored to
+                        your mood patterns and personal wellness goals.</p>
+                </div>
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-surface-container/50 group cursor-default">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-tertiary-container/40 flex items-center justify-center text-tertiary mb-8 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl"
+                            style="font-variation-settings: 'FILL' 1;">calendar_today</span></div>
+                    <h3 class="font-headline font-extrabold text-xl mb-3">Daily Tracking</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">Visualize your journey with
+                        detailed analytics and emotional mapping.</p>
+                </div>
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-surface-container/50 group cursor-default">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-surface-container-highest/40 flex items-center justify-center text-on-surface-variant mb-8 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl"
+                            style="font-variation-settings: 'FILL' 1;">lock</span></div>
+                    <h3 class="font-headline font-extrabold text-xl mb-3">Privacy-First</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">Your data is encrypted and
+                        private. We never share your personal conversations.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer snippet -->
+    <footer class="w-full border-t border-surface-container bg-white mt-auto">
+        <div class="px-12 py-16 text-center text-on-surface-variant opacity-70">© 2024 Serenity Mind.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

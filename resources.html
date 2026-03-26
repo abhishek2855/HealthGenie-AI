@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resources | Serenity Mind</title>
+    <script src="tailwind-config.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-background font-body text-on-surface sanctuary-bg flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-surface-container/50">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"><span
+                        class="material-symbols-outlined text-white text-xl">self_improvement</span></div>
+                <div class="text-xl font-bold text-primary tracking-tighter font-headline">Serenity Mind</div>
+            </a>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="index.html">Home</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="features.html">Features</a>
+                <a class="font-headline text-sm font-bold tracking-tight text-primary border-b-2 border-primary"
+                    href="resources.html">Resources</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="mood.html">Mood Tracker</a>
+                <a href="chat.html"
+                    class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-headline text-sm font-semibold shadow-md hover:bg-primary-dim transition-all">Start
+                    Chatting</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2"><span
+                    class="material-symbols-outlined">menu</span></button>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-32 flex-grow">
+        <section class="max-w-7xl mx-auto px-8 py-10">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 px-4 gap-4">
+                <div>
+                    <h2 class="font-headline text-4xl font-extrabold text-on-surface">Daily Wellness Digest</h2>
+                    <p class="text-on-surface-variant mt-2 font-medium">Bite-sized wisdom for a balanced mind.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 px-4">
+                <!-- Articles -->
+                <div
+                    class="bg-white rounded-3xl overflow-hidden group shadow-sm hover:shadow-xl transition-all border border-surface-container/50 cursor-pointer">
+                    <div class="h-56 overflow-hidden"><img alt="Breathing Exercise"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcdhcLad87lH6x_Ot-E6REX2m5FfRiXsnuiE_FH7bMDfSGRem_aP1uSucl1gZIP71m8ipwtHixs8yooABTt_hHgAYGcwEmiyF7mAHU0_Dvfxk2MqvmTk7hIkA1iARuZhDQVn_KHQfe9iyPhmXISYWOuACn0veHSv7Aj1x5WWhWVLhFZKIzshXZhs3weoBe3q24wTKx2ux5DzZI_r8wk6vFd1BNpbhepFdswUA0ZzaEGQj2XJiuzVBsz3_C-gA-GfRdbwrU8jMKq_o" />
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span
+                            class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-[10px] font-extrabold uppercase tracking-widest">Exercise</span>
+                        <h3 class="font-headline font-extrabold text-2xl group-hover:text-primary transition-colors">The
+                            4-7-8 Technique</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">A rhythmic breathing
+                            pattern that acts as a natural tranquilizer for the nervous system.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-3xl overflow-hidden group shadow-sm hover:shadow-xl transition-all border border-surface-container/50 cursor-pointer">
+                    <div class="h-56 overflow-hidden"><img alt="Meditation"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVUJJmHsSmFwiTapeGa5xyZobaNVsYw9hTUi7ciGGxrc2IihTfIf76yj-izd_zyby0S1Qfj2GF-vOd4fUuANuLdxqg23wnBbgeovyC8lq2THiRJqy6gc3AlcANmGrHDVmtcuKUKFO2B15B9AvIBAbfgU9Ww3kjTyjvbktDkK7zgsZzME3X-slytv8PQc0th3pwYdKwlr1bb5m9mjPO-PJYddxtpTX5RrkadF_U3-Yo2VK7OINJAq2nKP0w8CPGe_QL63CKJ0_7VHQ" />
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[10px] font-extrabold uppercase tracking-widest">Mindfulness</span>
+                        <h3 class="font-headline font-extrabold text-2xl group-hover:text-secondary transition-colors">
+                            Morning Zen</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">Start your day with 5
+                            minutes of mindful silence to ground your awareness and intention.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-3xl overflow-hidden group shadow-sm hover:shadow-xl transition-all border border-surface-container/50 cursor-pointer">
+                    <div class="h-56 overflow-hidden"><img alt="Sleep Tips"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0pyLSEUlmBrCpGcrizUlaWzHWD2d5I7uTU8eksyBwbYIv5SaOC7bkqfp6cedVCY1D7EiOjm5hEO9-cMSIkInJk09bzlrmYTX_-neiaPZUgvAYyp_KsCVpeuwSzzsBLe4lO1o9OXlC3KvKmrukDLOSxC8-kUIgqg6ll1XxgKi-eCb4EUdxXVhyfVwLkpoaTGmTZ7zhVmaN0eOFZ1cGq-qH7U8ANwoUsa4d0E4Ah25ZzQ6l34XezktSyYpAZYZK1GSsOUYbSRy0XZE" />
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span
+                            class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-[10px] font-extrabold uppercase tracking-widest">Sleep</span>
+                        <h3 class="font-headline font-extrabold text-2xl group-hover:text-tertiary transition-colors">
+                            Restorative Rest</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed opacity-80">How to optimize your sleep
+                            environment for deeper REM cycles and mental recovery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

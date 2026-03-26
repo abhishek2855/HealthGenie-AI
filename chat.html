@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat with AI | Serenity Mind</title>
+    <!-- CSS Plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+    <!-- REQUIRED: Tailwind Configuration must be inline here to restore colors -->
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "outline": "#767c7e", "on-error-container": "#6e0a12", "on-tertiary": "#fff6fd",
+                        "secondary-fixed": "#fad7ff", "on-background": "#2d3335", "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#9b9d9e", "surface-container-low": "#f1f4f5", "primary-fixed": "#95cfff",
+                        "on-secondary-fixed-variant": "#6e5275", "inverse-surface": "#0c0f10", "secondary-dim": "#65496c",
+                        "on-secondary-container": "#63486a", "tertiary-container": "#f8e9fa", "error-container": "#fa746f",
+                        "surface-variant": "#dee3e6", "on-tertiary-fixed": "#4c4350", "on-tertiary-fixed-variant": "#695f6d",
+                        "on-surface-variant": "#5a6062", "on-secondary": "#fff7fb", "primary-dim": "#0e5881",
+                        "primary-container": "#d0e4ff", "surface-container-high": "#e5e9eb", "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#dee3e6", "tertiary": "#665c69", "secondary-container": "#fad7ff",
+                        "on-surface": "#2d3335", "on-error": "#fff7f6", "surface": "#f8f9fa", "on-secondary-fixed": "#503657",
+                        "error-dim": "#67040d", "on-tertiary-container": "#5f5562", "on-primary-fixed-variant": "#005077",
+                        "secondary-fixed-dim": "#ecc9f2", "primary-fixed-dim": "#88c2f0", "on-primary": "#ffffff",
+                        "primary": "#22648e", "on-primary-fixed": "#00314c", "secondary": "#715578",
+                        "on-primary-container": "#001d33", "background": "#f8f9fa", "tertiary-dim": "#59505d",
+                        "error": "#a83836", "surface-dim": "#d5dbdd", "outline-variant": "#adb3b5", "surface-container": "#ebeef0",
+                        "surface-tint": "#22648e", "tertiary-fixed-dim": "#e9dbeb", "tertiary-fixed": "#f8e9fa", "inverse-primary": "#95cfff"
+                    },
+                    fontFamily: { "headline": ["Plus Jakarta Sans"], "body": ["Manrope"], "label": ["Manrope"] },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background font-body text-on-surface sanctuary-bg flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-surface-container/50">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"><span
+                        class="material-symbols-outlined text-white text-xl">self_improvement</span></div>
+                <div class="text-xl font-bold text-primary tracking-tighter font-headline">Serenity Mind</div>
+            </a>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="index.html">Home</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="features.html">Features</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="resources.html">Resources</a>
+                <a class="font-headline text-sm font-semibold tracking-tight text-on-surface-variant hover:text-primary transition-all"
+                    href="mood.html">Mood Tracker</a>
+                <a href="chat.html"
+                    class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-headline text-sm font-semibold shadow-md">Chatting</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2"><span
+                    class="material-symbols-outlined">menu</span></button>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-32 flex-grow">
+        <section class="max-w-4xl mx-auto px-8">
+            <div
+                class="bg-white rounded-3xl shadow-lg border border-surface-container-high flex flex-col h-[750px] overflow-hidden">
+                <div class="p-6 border-b border-surface-container flex items-center justify-between bg-white z-10">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-primary-container flex items-center justify-center text-primary shadow-sm">
+                            <span class="material-symbols-outlined"
+                                style="font-variation-settings: 'FILL' 1;">smart_toy</span></div>
+                        <div>
+                            <h3 class="font-headline font-bold text-on-surface">Serenity AI</h3>
+                            <p
+                                class="text-[10px] font-bold text-emerald-600 uppercase tracking-widest flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Active Companion
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div id="chat-history" class="flex-1 overflow-y-auto p-8 space-y-8 no-scrollbar bg-slate-50/30">
+                    <div class="flex flex-col items-start max-w-[85%]">
+                        <div
+                            class="bg-white text-on-surface p-5 rounded-2xl rounded-tl-sm border border-surface-container text-body shadow-sm">
+                            Hello! I'm Serenity. I'm here to listen without judgment. How are you feeling today?</div>
+                        <span
+                            class="text-[10px] mt-2 font-bold text-on-surface-variant uppercase tracking-wider ml-1">AI
+                            • 10:02 AM</span>
+                    </div>
+                </div>
+                <div class="p-6 space-y-4 bg-white border-t border-surface-container">
+                    <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+                        <button
+                            class="chat-prompt-btn whitespace-nowrap px-4 py-2 bg-surface-container-low rounded-full border border-transparent hover:border-primary/20 text-xs font-bold text-primary transition-all hover:bg-primary-container">I'm
+                            stressed</button>
+                        <button
+                            class="chat-prompt-btn whitespace-nowrap px-4 py-2 bg-surface-container-low rounded-full border border-transparent hover:border-primary/20 text-xs font-bold text-primary transition-all hover:bg-primary-container">I
+                            feel anxious</button>
+                    </div>
+                    <div class="relative flex items-center">
+                        <input id="chat-input"
+                            class="w-full pl-6 pr-14 py-4 rounded-2xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-body outline-none"
+                            placeholder="Talk to Serenity..." type="text" />
+                        <button id="send-btn"
+                            class="absolute right-3 w-10 h-10 bg-primary text-on-primary rounded-xl flex items-center justify-center hover:scale-105 active:scale-95 shadow-md"><span
+                                class="material-symbols-outlined text-xl">send</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
